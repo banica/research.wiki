@@ -1,42 +1,60 @@
-2025 Early Skills Program: O Oportunitate Unică de Inițiere în Cercetare pentru Liceeni
-Programul "Early Skills Program" este o inițiativă pilot inovatoare, inspirată de modele educaționale de succes din Germania și alte țări europene. Conceput pentru a oferi elevilor de liceu o experiență autentică de lucru în centre de cercetare de top, programul se desfășoară pe parcursul verii anului 2025 și se concentrează pe dezvoltarea de proiecte practice, utilizând tehnologie de ultimă generație.
+Absolut! Iată conceptul programului "2025 Early Skills Program" formatat ca o pagină de GitHub Wiki. Am inclus secțiuni clare și formatare specifică pentru a fi ușor de citit și de înțeles.
 
-Ce Oferă Programul?
-O Poartă către Lumea Cercetării:
-Obiectivul fundamental al programului este de a le oferi elevilor, în premieră, șansa de a vedea și de a experimenta direct cum se lucrează în centre de cercetare cu tehnologie de vârf. Este o șansă unică de a descoperi pasiunea pentru știință și tehnologie într-un mediu stimulativ.
+2025 Early Skills Program
+Despre Program
+Early Skills Program este o inițiativă pilot inovatoare, inspirată de modele educaționale de succes din Germania și alte țări europene. Conceput pentru a oferi elevilor de liceu o experiență autentică de lucru în centre de cercetare de top, programul se desfășoară pe parcursul verii anului 2025 și se concentrează pe dezvoltarea de proiecte practice, utilizând tehnologie de ultimă generație.
 
-Proiecte Practice cu Impact Real:
-Participanții vor lucra în echipe de 2-6 persoane la proiecte provocatoare, al căror nivel de dificultate este, în mod deliberat, peste cunoștințele lor actuale. Această abordare stimulează lucrul în echipă, creativitatea și capacitatea de a găsi soluții la probleme complexe. Tematica proiectelor se axează pe robotică umanoidă și alte tehnologii software și hardware de ultimă generație.
-La finalul programului, fiecare echipă va prezenta un raport de cercetare detaliat și o aplicație funcțională. Succesul proiectului este măsurat prin atingerea unei baze de 100 de utilizatori (bază pusă la dispoziție de organizatori), demonstrând impactul real al muncii depuse.
+Obiective
+Obiectivul fundamental al programului este de a le oferi elevilor, în premieră, șansa de a vedea și de a experimenta direct cum se lucrează în centre de cercetare cu tehnologie de vârf. Este o șansă unică de a descoperi pasiunea pentru știință și tehnologie într-un mediu stimulativ, pregătindu-i pentru viitoare cariere în cercetare și dezvoltare.
 
-Învățare Autonomă și Acces la Resurse Premium:
-Programul se bazează pe învățarea autonomă, oferind acces la resurse educaționale vaste: cursuri universitare de la Facultatea de Automatică și Calculatoare (UPB) și de la universități internaționale de prestigiu, precum și materiale de pe platforme MOOC și cursuri de la giganți tehnologici (Microsoft, Google, Autodesk). Nu se fac predări clasice; în schimb, un forum dedicat va fi disponibil pentru întrebări și discuții.
-
-Cui Se Adresează Programul?
-Public Țintă:
-Programul se adresează în special elevilor de liceu din clasele IX-XI (în anul academic 2025-2026), cu posibilitatea participării și a elevilor de clasa a XII-a în anumite condiții.
-
+Cui Se Adresează?
+Public Țintă: Elevi de liceu din clasele IX-XI (în anul academic 2025-2026). În anumite condiții, pot participa și elevi de clasa a XII-a.
+Număr de Participanți: Aproximativ 60 de elevi.
 Criterii de Participare:
-Nu sunt necesare cunoștințe tehnice prealabile. Criteriile esențiale sunt seriozitatea și curiozitatea. Prin seriozitate înțelegem un angajament total pe durata programului, iar prin curiozitate, dorința de a căuta și a găsi soluții la probleme. Programul va găzdui aproximativ 60 de elevi.
-
+Seriozitate: Angajament total pe durata programului, concentrare exclusivă pe activitățile proiectului.
+Curiozitate: Dorința de a căuta, a explora și a găsi soluții la problemele date.
+Nu sunt necesare cunoștințe tehnice prealabile. Programul este conceput pentru a introduce elevii în aceste domenii.
 Cum Se Desfășoară Programul?
-Perioada și Programul de Lucru:
-Programul a demarat deja în mai 2025 și se va încheia pentru elevi în prima zi de școală a anului academic 2025-2026.
-Programul de lucru este zilnic, între orele 8:00 și 14:00, structurat în:
-
-4 ore de laborator (practic): Lucru efectiv la proiecte.
-2 ore de studiu teoretic (platformă online): Asimilarea cunoștințelor necesare din materialele puse la dispoziție.
-Model de Mentorat Unic:
-Elevii vor fi ghidați de studenți de la Facultatea de Automatică și Calculatoare, Universitatea Politehnică București. Acești studenți sunt la rândul lor participanți într-un program similar, dar mai avansat, dedicat studenților, ceea ce încurajează un mentorat de tip "peer-to-peer" și o colaborare dinamică.
-
-Locație și Flexibilitate:
-Pentru elevii din București, prezența fizică este obligatorie la laboratoarele de cercetare. Pentru elevii din provincie, programul se desfășoară în format hibrid, necesitând minim 2 și maxim 3 prezențe fizice la predările intermediare ale proiectelor. Elevii din provincie sunt încurajați să vină și să lucreze oricând în hub-ul dedicat din București pentru a beneficia la maximum de resursele disponibile.
-
-Beneficii Suplimentare
-Pregătire pentru Bacalaureat și Viața de Student:
-Pe lângă experiența de cercetare, programul oferă o excelentă ocazie de a aprofunda materia pentru Bacalaureat la discipline precum Matematică, Fizică și Informatică, prin aplicații practice și studiu intensiv. Este, de asemenea, un program de tip "pre-student", oferind o perspectivă realistă asupra vieții de student într-un cadru universitar.
-
-Oportunități Internaționale:
-Participanții care finalizează cu succes programul vor primi certificări și vor avea posibilitatea de a continua într-un cadru internațional, participând la sesiuni de comunicări științifice și deschizându-le noi orizonturi academice și profesionale.
-
-"2025 Early Skills Program" nu este un program perfect, ci o metodă de lucru prin proiecte, care își propune să ofere elevilor acces neîngrădit la resurse educaționale de top și la spații de cercetare, inspirându-i să-și urmeze potențialul în domeniile științei și tehnologiei.
+Perioada și Programul de Lucru
+Durată: Programul a început în mai 2025 și se va încheia pentru elevi în prima zi de școală a anului academic 2025-2026.
+Program Zilnic:
+Ore: Zilnic, între 8:00 și 14:00.
+Structură:
+4 ore laborator (practic): Lucru efectiv la proiecte în echipe.
+2 ore teoretic (platformă online): Studiu individual al materialelor puse la dispoziție.
+Echipe și Proiecte
+Echipe: Se formează echipe de 2-6 persoane.
+Tematică: Proiectele sunt bazate pe aptitudini și interese, cu o tematică de dificultate peste nivelul membrilor din echipă. Aceasta este menită să stimuleze lucrul în echipă și contribuția fiecărui membru.
+Domenii: Se va lucra cu roboți umanoizi și tehnologie de ultimă generație (software și hardware).
+Livrabile Finale:
+Un raport de cercetare detaliat.
+O aplicație funcțională.
+Evaluare
+Criteriu: Evaluarea se face binar, cu 0 sau 1.
+0 (Zero): Proiectul nu are un impact măsurabil (mai puțin de 100 de utilizatori).
+1 (Unu): Proiectul are impact asupra unei baze de 100 de utilizatori. Baza de utilizatori este pusă la dispoziție de către organizatori.
+Resurse și Suport
+Resurse Educaționale
+Materiale de Curs: Cursuri și materiale academice la nivel de facultate, predate la Facultatea de Automatică și Calculatoare (UPB), alte facultăți din cadrul UPB și universități internaționale.
+Platforme Online: Resurse existente pe platforme specializate de tip MOOC și cursuri puse la dispoziție de dezvoltatori mari de tehnologie (ex: Microsoft, Google, Autodesk).
+Forum Suport: Un forum dedicat unde se răspunde la întrebări.
+Mentorat
+Mentori: Studenți de la Facultatea de Automatică și Calculatoare (UPB) care sunt, la rândul lor, participanți la programul dedicat studenților (mai avansat). Această abordare favorizează un mentorat de tip "peer-to-peer".
+Acces la Facilități
+Laboratoare de Cercetare: Acces la laboratoare de cercetare cu tehnologie de top.
+Software Profesional: Utilizarea de software profesional specific domeniului.
+Hub de Lucru: Un spațiu dedicat unde participanții pot lucra.
+Logistica
+Prezența Fizică
+Elevi din București: Prezența fizică obligatorie.
+Elevi din Provincie: Format hibrid. Sunt necesare minim 2 și maxim 3 prezențe fizice la predările intermediare ale proiectelor. Elevii din provincie pot veni oricând să lucreze în hub-ul nostru de lucru. Deși programul este hibrid, ne așteptăm să fie mai dificil pentru cei fără prezență fizică constantă.
+Parteneri
+Universitatea Parteneră: Universitatea Politehnică București (UPB).
+Facultatea Parteneră Principală: Facultatea de Automatică și Calculatoare (UPB).
+Beneficii Suplimentare pentru Participanți
+Vedere asupra Vieții de Student: Un program de tip "pre-student" care le oferă o idee despre viața academică și de cercetare.
+Pregătire Academică: O bună ocazie de a parcurge materia de bacalaureat în avans la materii precum Matematică, Fizică și Informatică, prin aplicarea practică a cunoștințelor.
+Certificări: Participare la sesiuni de comunicări științifice unde vor primi certificări la finalizarea cu succes a programului.
+Oportunități Internaționale: Posibilitatea de a continua programul într-un cadru internațional (doar dacă este finalizat cu succes), deschizându-le noi perspective academice.
+Viziune
+Acest program pilot nu își propune să fie "perfect", ci o metodă de lucru prin proiecte. Scopul său principal este de a oferi elevilor acces la resurse educaționale și spații de cercetare de înaltă calitate, stimulându-le curiozitatea și dezvoltându-le abilitățile practice într-un mediu colaborativ și inovator.
