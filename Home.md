@@ -1,4 +1,4 @@
-# 2025 Early Skills Program (Elevi)
+# 2025 Early Skills Program pentru Elevi
 
 **Acesta este un draft al prezentarii programului 2025 Early Skills Program**
 
