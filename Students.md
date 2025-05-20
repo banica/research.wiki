@@ -1,27 +1,54 @@
-FAQ
+2025 Early Skills Program pentru Studenți
+Despre Program
+Early Skills Program este o inițiativă intensivă și practică, dedicată studenților, concepută pentru a oferi o experiență imersivă în lumea cercetării de avangardă și a dezvoltării tehnologice. Similar modelului de succes adoptat pentru liceeni, acest program este adaptat complexității academice și aspirațiilor profesionale ale studenților, facilitând accesul direct la laboratoare de cercetare cu tehnologie de top.
 
+Obiective
+Programul urmărește să ofere studenților oportunitatea de a:
 
-1.Ai spus 6/zi, cât reprezintă curs cât reprezintă lucrul individual și cât in echipa? 
+Dezvolta Proiecte de Licență/Masterat: Realizarea unor lucrări practice relevante, care pot constitui componente fundamentale ale tezelor de licență sau disertație, chiar înainte de a parcurge cursurile aferente.
+Implicare în Cercetare Reală: Participarea activă în proiecte de cercetare concrete, integrându-se direct în eforturile de dezvoltare ale lucrărilor de doctorat ale studenților de la școala doctorală.
+Dobândirea de Abilități Practice: Acumularea de cunoștințe și competențe tehnice fundamentale prin lucrul la proiecte reale, depășind abordarea pur teoretică.
+Cui Se Adresează?
+Public Țintă: Studenți din orice an de studiu (licență sau masterat).
+Număr de Participanți: Ne așteptăm la un număr de 24-30 de studenți.
+Criterii de Participare:
+Seriozitate: Angajament deplin și concentrare exclusivă pe activitățile proiectului pe durata programului.
+Curiozitate: Dorința de a explora, a inova și de a găsi soluții la probleme complexe.
+Nu sunt necesare cunoștințe tehnice prealabile aprofundate. Proiectele sunt structurate pentru a facilita dobândirea abilităților necesare și fundamentarea cunoștințelor tehnice pe parcurs.
+Cum Se Desfășoară Programul?
+Perioada și Programul de Lucru
+Durată: Programul a demarat în mai 2025 și se va încheia la 1 octombrie 2025.
+Program Zilnic:
+Ore: Zilnic, între 8:00 și 14:00.
+Structură:
+4 ore laborator (practic): Lucru efectiv la proiecte în echipe.
+2 ore teoretic (platformă online): Studiu individual al materialelor avansate.
+Echipe și Proiecte
+Echipe: Se formează echipe de 2-6 persoane.
+Nivel Proiect: Proiectele sunt mai avansate decât cele ale elevilor și sunt concepute pentru a integra studenții în cercetări reale, de frontieră.
+Domenii: Se va lucra cu roboți umanoizi și tehnologie de ultimă generație (software și hardware), cu un accent pe aplicații și cercetare avansată.
+Livrabile Finale:
+Un raport de cercetare detaliat.
+O aplicație funcțională.
+Evaluare
+Criteriu: Evaluarea se face binar, cu 0 sau 1.
+0 (Zero): Proiectul nu are un impact măsurabil (mai puțin de 100 de utilizatori finali).
+1 (Unu): Proiectul are impact asupra unei baze de 100 de utilizatori finali. Baza de utilizatori este pusă la dispoziție de către organizatori.
+Resurse și Suport
+Resurse Educaționale Avansate
+Materiale de Curs: Cursuri și certificări profesionale, alături de cursuri avansate de masterat, predate la Facultatea de Automatică și Calculatoare (UPB), alte facultăți din cadrul UPB și universități internaționale.
+Platforme Online: Resurse existente pe platforme specializate de tip MOOC și cursuri puse la dispoziție de dezvoltatori mari de tehnologie (ex: Microsoft, Google, Autodesk).
+Forum Suport: Un forum dedicat unde se răspunde la întrebări.
+Mentorat
+Mentori: Studenți doctoranzi, profesori sau cercetători din cadrul Universității Politehnice București, asigurând îndrumare specializată și expertiză în domeniile de cercetare.
+Acces la Facilități
+Laboratoare de Cercetare: Acces la laboratoare de cercetare de top, dotate cu tehnologie de ultimă generație.
+Software Profesional: Utilizarea de software profesional specific domeniului, la nivel avansat.
+Hub de Lucru: Un spațiu dedicat unde participanții pot lucra, cu flexibilitate pentru studenții din afara Bucureștiului (prezență fizică obligatorie pentru studenții din București; minim 2-3 prezențe fizice pentru studenții din provincie, cu posibilitatea de a lucra oricând în hub).
+Oportunități Post-Program
+Finalizarea cu succes a programului deschide uși către oportunități semnificative:
 
-Copiii prefera sa  sa înceapă mai târziu, după 10.
-
-R: Vom avea circa 60 de elevi, nu putem organiza sesiuni decat in intervalul 8-14.
- 
-2.Formarea e online ? Sau fizic? Sau ambele? Sau cele 6 ore cuprind formare + ore de lucru individual/in echipa care poate fi acasă? E greu sa ii faci sa se intalneasca in fiecare zi. Pt cât timp? O luna? Doua sapt zilnic? Copiii au plecări cu părinții, in tabere etc. Toți la un loc nu vor fi mult timp.
-
-Se formeaza grupe de 2-6 persoane care vor lucra la proiecte. Nu cautam cunostinte tehnice. Formarea este in special cu resurse care vor fi puse la dispozitie si online iar explicate pe o singura platforma pentru toti. Vor putea sa isi ia liber pentru maxim 10 zile in total. Daca au nevoie de mai multa vacanta mai bine nu se baga.
-
-3.Cum se cheamă concursul la care se urmărește sa participe?
-Unul din concursuri se numeste Eurobot (www.eurobot.org) Insa vom face proiecte si pentru alte zone decat cea de robotica, folosind tehnologie de ultima ora. Pentru ei este o selectie pentru proiectele noastre de cercetare pe care le desfasuram pentru anul academic 2025-26.
-
-4.Partea fizica de lucru in echipa se va face și la Bucuresti săptămânal sau formatorii vor veni aici sau se face on line formarea? Spuneai de Politehnica, și nu am inteles.
-
-Avem 2-3 laboratoare care pot acomoda pana la 24 de persoane la Facultatea de Automatica si Calculatoare. Este necesara prezenta fizica de minim 2 ori, maxim 3 ori in functie de proiect. In schimb oricand vor pot veni la hub-ul nostru de la Facultatea de Automatica si Calculatoare. In modul asta pot vedea cum e viata de student.
-
-5.Care sunt noțiunile de baza pe care sa le știe elevii? In ce limbaj vor lucra? 
-Nu au nevoie de nicio cunostinta tehnica, doar seriozitate si curiozitate. Nu cautam oameni tehnici ci pot veni si de la alte discipline.
-
-6.Care e scopul final? Un produs finit? Un robot sau programe/codare?
-Scopul final este sa genereze proiecte viabile care sa aiba minim 100 de utilizatori. Pentru asta vor avea suportul si al unor studenti si masteranzi, dar si al unor doctoranzi. 
-
-Daca pe 30.05.2025 organizam o sesiune de prezentare voi putea raspunde si la intrebari.
+Oportunități de Carieră: Acces la oportunități de carieră în medii profesionale de top.
+Internshipuri: Posibilitatea de a accesa internshipuri la companii partenere din industria software.
+Certificări: Obținerea de certificări profesionale recunoscute.
+"2025 Early Skills Program pentru Studenți" este o inițiativă pragmatică, concentrată pe dezvoltarea abilităților prin proiecte reale și pe integrarea studenților în ecosistemul de cercetare. Nu ne dorim să fie un program perfect, ci o metodă de lucru prin proiecte, care să ofere acces la resurse educaționale și la spații de cercetare esențiale pentru dezvoltarea viitorilor specialiști și cercetători.
