@@ -13,7 +13,7 @@ Număr de Participanți: Aproximativ 60 de elevi.
 ## Criterii de Participare
  - Seriozitate: Angajament total pe durata programului, concentrare exclusivă pe activitățile proiectului.
  - Curiozitate: Dorința de a căuta, a explora și a găsi soluții la problemele date.
- - Nu sunt necesare cunoștințe tehnice prealabile. Programul este conceput pentru a introduce elevii în aceste domenii.
+ - **Nu sunt necesare cunoștințe tehnice prealabile. Programul este conceput pentru a introduce elevii în aceste domenii.**
 
 ## Cum Se Desfășoară Programul?
 Perioada și Programul de Lucru
