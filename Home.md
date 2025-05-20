@@ -1,36 +1,36 @@
 # 2025 Early Skills Program
 
-## Despre Program
+## 1. Despre Program
 Early Skills Program este o **inițiativă pilot**, inspirată de modele educaționale de succes din Germania și alte țări europene. Conceput pentru a oferi elevilor de liceu o experiență autentică de lucru în centre de cercetare de top, programul se desfășoară pe parcursul verii anului 2025 și se concentrează pe dezvoltarea de proiecte practice, utilizând tehnologie de ultimă generație.
 
-## Obiective
+## 2. Obiective
 **Obiectivul fundamental al programului este de a le oferi elevilor, în premieră, șansa de a vedea și de a experimenta direct cum se lucrează în centre de cercetare cu tehnologie de vârf.** Este o șansă unică de a descoperi pasiunea pentru știință și tehnologie într-un mediu stimulativ, pregătindu-i pentru viitoare cariere în cercetare și dezvoltare.
 
-## Cui Se Adresează?
+## 3. Cui Se Adresează?
 Public Țintă: Elevi de liceu din clasele IX-XI (în anul academic 2024-2025). În anumite condiții, pot participa și elevi de clasa a XII-a.
 Număr de Participanți: Aproximativ 60 de elevi.
 
-## Criterii de Participare
+## 4. Criterii de Participare
  - Seriozitate: Angajament total pe durata programului, concentrare exclusivă pe activitățile proiectului.
  - Curiozitate: Dorința de a căuta, a explora și a găsi soluții la problemele date.
  - **Nu sunt necesare cunoștințe tehnice prealabile. Programul este conceput pentru a introduce elevii în aceste domenii.**
 
-## Cum Se Desfășoară Programul?
+## 5. Cum Se Desfășoară Programul?
 Perioada și Programul de Lucru
 Durată: Programul a început în mai 2025 și se va încheia pentru elevi în prima zi de școală a anului academic 2025-2026.
 Program Zilnic:
 Ore: Zilnic, între 8:00 și 14:00.
-## Structură:
-4 ore laborator (practic): Lucru efectiv la proiecte în echipe.
-2 ore teoretic (platformă online): Studiu individual al materialelor puse la dispoziție.
-## Echipe și Proiecte
+## 6. Structură:
+ - 4 ore laborator (practic): Lucru efectiv la proiecte în echipe.
+ - 2 ore teoretic (platformă online): Studiu individual al materialelor puse la dispoziție.
+## 6. Echipe și Proiecte
 Echipe: Se formează echipe de 2-6 persoane.
 Tematică: Proiectele sunt bazate pe aptitudini și interese, cu o tematică de dificultate peste nivelul membrilor din echipă. Aceasta este menită să stimuleze lucrul în echipă și contribuția fiecărui membru.
 Domenii: Se va lucra cu roboți umanoizi și tehnologie de ultimă generație (software și hardware).
-## Livrabile Finale:
+## 7. Livrabile Finale:
 Un raport de cercetare detaliat.
 O aplicație funcțională.
-## Evaluare
+## 8. Evaluare
 Criteriu: Evaluarea se face binar, cu 0 sau 1.
 0 (Zero): Proiectul nu are un impact măsurabil (mai puțin de 100 de utilizatori).
 1 (Unu): Proiectul are impact asupra unei baze de 100 de utilizatori. Baza de utilizatori este pusă la dispoziție de către organizatori.
