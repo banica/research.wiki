@@ -1,3 +1,5 @@
+Grozav! Iată descrierea programului "2025 Early Skills Program pentru Studenți", formatată pentru o pagină de GitHub Wiki.
+
 2025 Early Skills Program pentru Studenți
 Despre Program
 Early Skills Program este o inițiativă intensivă și practică, dedicată studenților, concepută pentru a oferi o experiență imersivă în lumea cercetării de avangardă și a dezvoltării tehnologice. Similar modelului de succes adoptat pentru liceeni, acest program este adaptat complexității academice și aspirațiilor profesionale ale studenților, facilitând accesul direct la laboratoare de cercetare cu tehnologie de top.
@@ -5,7 +7,7 @@ Early Skills Program este o inițiativă intensivă și practică, dedicată stu
 Obiective
 Programul urmărește să ofere studenților oportunitatea de a:
 
-Dezvolta Proiecte de Licență/Masterat: Realizarea unor lucrări practice relevante, care pot constitui componente fundamentale ale tezelor de licență sau disertație, chiar înainte de a parcurge cursurile aferente.
+Dezvolta Proiecte de Licență/Masterat: Realizarea unor lucrări practice relevante, care pot constitui componente fundamentale ale tezelor de licență sau disertație, chiar înainte de a parcurge cursurile aferente la facultate.
 Implicare în Cercetare Reală: Participarea activă în proiecte de cercetare concrete, integrându-se direct în eforturile de dezvoltare ale lucrărilor de doctorat ale studenților de la școala doctorală.
 Dobândirea de Abilități Practice: Acumularea de cunoștințe și competențe tehnice fundamentale prin lucrul la proiecte reale, depășind abordarea pur teoretică.
 Cui Se Adresează?
@@ -51,4 +53,5 @@ Finalizarea cu succes a programului deschide uși către oportunități semnific
 Oportunități de Carieră: Acces la oportunități de carieră în medii profesionale de top.
 Internshipuri: Posibilitatea de a accesa internshipuri la companii partenere din industria software.
 Certificări: Obținerea de certificări profesionale recunoscute.
-"2025 Early Skills Program pentru Studenți" este o inițiativă pragmatică, concentrată pe dezvoltarea abilităților prin proiecte reale și pe integrarea studenților în ecosistemul de cercetare. Nu ne dorim să fie un program perfect, ci o metodă de lucru prin proiecte, care să ofere acces la resurse educaționale și la spații de cercetare esențiale pentru dezvoltarea viitorilor specialiști și cercetători.
+Viziune
+"2025 Early Skills Program pentru Studenți" este o inițiativă pragmatică, concentrată pe dezvoltarea abilităților prin proiecte reale și pe integrarea studenților în ecosistemul de cercetare. Nu își propune să fie un program perfect, ci o metodă de lucru prin proiecte, care să ofere acces la resurse educaționale și la spații de cercetare esențiale pentru dezvoltarea viitorilor specialiști și cercetători.
