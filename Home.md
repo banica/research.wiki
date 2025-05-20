@@ -1,19 +1,20 @@
 # 2025 Early Skills Program
 
 ## Despre Program
-Early Skills Program este o inițiativă pilot inovatoare, inspirată de modele educaționale de succes din Germania și alte țări europene. Conceput pentru a oferi elevilor de liceu o experiență autentică de lucru în centre de cercetare de top, programul se desfășoară pe parcursul verii anului 2025 și se concentrează pe dezvoltarea de proiecte practice, utilizând tehnologie de ultimă generație.
+Early Skills Program este o **inițiativă pilot**, inspirată de modele educaționale de succes din Germania și alte țări europene. Conceput pentru a oferi elevilor de liceu o experiență autentică de lucru în centre de cercetare de top, programul se desfășoară pe parcursul verii anului 2025 și se concentrează pe dezvoltarea de proiecte practice, utilizând tehnologie de ultimă generație.
 
 ## Obiective
-Obiectivul fundamental al programului este de a le oferi elevilor, în premieră, șansa de a vedea și de a experimenta direct cum se lucrează în centre de cercetare cu tehnologie de vârf. Este o șansă unică de a descoperi pasiunea pentru știință și tehnologie într-un mediu stimulativ, pregătindu-i pentru viitoare cariere în cercetare și dezvoltare.
+**Obiectivul fundamental al programului este de a le oferi elevilor, în premieră, șansa de a vedea și de a experimenta direct cum se lucrează în centre de cercetare cu tehnologie de vârf.** Este o șansă unică de a descoperi pasiunea pentru știință și tehnologie într-un mediu stimulativ, pregătindu-i pentru viitoare cariere în cercetare și dezvoltare.
 
 ## Cui Se Adresează?
-Public Țintă: Elevi de liceu din clasele IX-XI (în anul academic 2025-2026). În anumite condiții, pot participa și elevi de clasa a XII-a.
+Public Țintă: Elevi de liceu din clasele IX-XI (în anul academic 2024-2025). În anumite condiții, pot participa și elevi de clasa a XII-a.
 Număr de Participanți: Aproximativ 60 de elevi.
 
 ## Criterii de Participare
-Seriozitate: Angajament total pe durata programului, concentrare exclusivă pe activitățile proiectului.
-Curiozitate: Dorința de a căuta, a explora și a găsi soluții la problemele date.
-Nu sunt necesare cunoștințe tehnice prealabile. Programul este conceput pentru a introduce elevii în aceste domenii.
+ - Seriozitate: Angajament total pe durata programului, concentrare exclusivă pe activitățile proiectului.
+ - Curiozitate: Dorința de a căuta, a explora și a găsi soluții la problemele date.
+ - Nu sunt necesare cunoștințe tehnice prealabile. Programul este conceput pentru a introduce elevii în aceste domenii.
+
 ## Cum Se Desfășoară Programul?
 Perioada și Programul de Lucru
 Durată: Programul a început în mai 2025 și se va încheia pentru elevi în prima zi de școală a anului academic 2025-2026.
