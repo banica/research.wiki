@@ -3,7 +3,7 @@
 **Acesta este un draft al prezentarii programului 2025 Early Skills Program**
 
 ## 1. Despre Program
-Early Skills Program este o **inițiativă pilot**, inspirată de modele educaționale de succes din Germania și alte țări europene. Conceput pentru a oferi elevilor de liceu o experiență autentică de lucru în centre de cercetare de top, programul se desfășoară pe parcursul verii anului 2025 și se concentrează pe dezvoltarea de proiecte practice, utilizând tehnologie de ultimă generație.
+Early Skills Program este o **inițiativă pilot**, inspirată de modele educaționale din Germania 🇩🇪. Conceput pentru a oferi elevilor de liceu o experiență autentică de lucru în centre de cercetare de top, programul se desfășoară pe parcursul verii anului 2025 și se concentrează pe dezvoltarea de proiecte practice, utilizând tehnologie de ultimă generație.
 
 ## 2. Obiective
 **Obiectivul fundamental al programului este de a le oferi elevilor, în premieră, șansa de a vedea și de a experimenta direct cum se lucrează în centre de cercetare cu tehnologie de vârf.** Este o șansă unică de a descoperi pasiunea pentru știință și tehnologie într-un mediu stimulativ, pregătindu-i pentru viitoare cariere în cercetare și dezvoltare.
